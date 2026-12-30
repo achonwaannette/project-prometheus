@@ -1,0 +1,16 @@
+# Roblox Studio place & model files (keep binary assets out of Git)
+*.rbxl
+*.rbxlx
+*.rbxm
+*.rbxmx
+*.rbxl.lock
+*.rbxlx.lock
+
+# Rojo & toolchain temp files
+sourcemap.json
+*.tmp
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
