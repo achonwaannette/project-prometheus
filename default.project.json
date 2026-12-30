@@ -16,7 +16,6 @@
     },
     "StarterPlayer": {
       "StarterPlayerScripts": {
-        "$className": "LocalScript",
         "$ignoreUnknownInstances": true,
         "Client": {
           "$path": "src/Client"
